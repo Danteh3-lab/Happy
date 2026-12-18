@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'">
-  <title>DANBOT Control Deck</title>
+  <title>Hypervision · For Honor</title>
   <link rel="stylesheet" href="styles/tokens.css">
   <link rel="stylesheet" href="styles/base.css">
   <link rel="stylesheet" href="styles/layout.css">
@@ -53,7 +53,9 @@
   <div class="app">
     <header class="titlebar">
       <div class="brand">
-        <span class="brand-name">danbot<span class="brand-tld">.deck</span></span>
+        <img class="brand-logo" src="assets/hv-logo.png" alt="">
+        <span class="brand-name">HYPERVISION</span>
+        <span class="brand-tld">FOR HONOR</span>
       </div>
       <nav class="topnav" aria-label="Pages" data-bind-hide="gated" hidden>
         <ul class="nav-list">
@@ -79,9 +81,9 @@
     </header>
 
     <!-- ============================== ACCESS GATE (account, then license) -->
-    <section class="gate" data-bind-show="gated" aria-label="Sign in to DANBOT">
+    <section class="gate" data-bind-show="gated" aria-label="Sign in to Hypervision For Honor">
       <div class="gate-panel">
-        <svg class="icon gate-mark" aria-hidden="true"><use href="#i-logo"/></svg>
+        <img class="gate-logo" src="assets/hv-logo.png" alt="">
 
         <div class="gate-wait" data-bind-show="gateWaiting" role="status" aria-live="polite">
           <svg class="icon spin" aria-hidden="true"><use href="#i-spinner"/></svg>

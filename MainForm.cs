@@ -31,8 +31,8 @@ public sealed class MainForm : Form, IUiSink, IUiDispatcher
 
     public MainForm()
     {
-        Text = $"DANBOT Control Deck {BuildInfo.Display}";
-        BackColor = Color.FromArgb(10, 11, 14);
+        Text = $"Hypervision For Honor {BuildInfo.Display}";
+        BackColor = Color.FromArgb(3, 7, 19);
         FormBorderStyle = FormBorderStyle.None;
         StartPosition = FormStartPosition.CenterScreen;
         ClientSize = new Size(1180, 760);

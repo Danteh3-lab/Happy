@@ -17,21 +17,36 @@
   align-items: center;
   gap: var(--sp-4);
   padding: 0 var(--sp-3) 0 var(--sp-6);
-  background: rgba(8, 8, 12, 0.72);
+  background: rgba(6, 13, 27, 0.78);
   border-bottom: 1px solid var(--line-1);
   backdrop-filter: blur(24px) saturate(1.4);
   user-select: none;
 }
-.brand { display: flex; align-items: center; min-width: 0; }
+.brand { display: flex; align-items: center; gap: var(--sp-2); min-width: 0; }
+.brand-logo { width: auto; height: 22px; flex: none; }
 .brand-name {
   font-family: var(--font-display);
-  font-size: 22px;
-  font-weight: 700;
-  letter-spacing: -0.045em;
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
   line-height: 1;
   white-space: nowrap;
 }
-.brand-tld { color: var(--accent); }
+.brand-tld {
+  height: 22px;
+  display: inline-flex;
+  align-items: center;
+  padding: 0 9px;
+  color: var(--accent);
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-line);
+  border-radius: var(--r-pill);
+  font-family: var(--font-display);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  white-space: nowrap;
+}
 .titlebar-actions { display: flex; align-items: center; justify-content: flex-end; gap: var(--sp-1); min-width: 0; }
 
 .title-btn {
@@ -117,7 +132,7 @@
   inset: 10% 15% auto;
   height: 60%;
   pointer-events: none;
-  background: radial-gradient(ellipse 50% 50% at 50% 40%, rgba(251, 191, 36, 0.1), transparent 70%);
+  background: radial-gradient(ellipse 50% 50% at 50% 40%, rgba(59, 130, 246, 0.13), transparent 70%);
   filter: blur(40px);
 }
 .gate-panel {
@@ -125,14 +140,14 @@
   justify-items: center;
   width: min(400px, 100%);
   padding: var(--sp-8);
-  background: rgba(13, 13, 18, 0.82);
+  background: rgba(16, 24, 40, 0.88);
   border: 1px solid var(--line-2);
   border-radius: var(--r-lg);
   box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
   backdrop-filter: blur(24px) saturate(1.4);
   animation: page-in var(--dur-3) var(--ease-out) both;
 }
-.gate-mark { width: 40px; height: 40px; margin-bottom: var(--sp-5); color: var(--accent); }
+.gate-logo { width: auto; height: 48px; margin-bottom: var(--sp-5); filter: drop-shadow(0 8px 26px rgba(59, 130, 246, 0.28)); }
 .gate-wait { display: flex; align-items: center; gap: var(--sp-2); color: var(--text-2); font-size: var(--fs-15); }
 .gate-wait .icon { width: 18px; height: 18px; color: var(--accent); }
 .gate-step { display: grid; gap: var(--sp-4); width: 100%; }
@@ -166,8 +181,8 @@
   height: 80%;
   pointer-events: none;
   background:
-    radial-gradient(ellipse 38% 50% at 35% 50%, rgba(251, 191, 36, 0.09), transparent 70%),
-    radial-gradient(ellipse 32% 44% at 68% 45%, rgba(74, 218, 230, 0.05), transparent 70%);
+    radial-gradient(ellipse 38% 50% at 35% 50%, rgba(59, 130, 246, 0.11), transparent 70%),
+    radial-gradient(ellipse 32% 44% at 68% 45%, rgba(0, 166, 244, 0.06), transparent 70%);
   filter: blur(40px);
   animation: aurora-drift 26s ease-in-out infinite alternate;
   will-change: transform;
@@ -202,7 +217,7 @@
   align-items: center;
   gap: var(--sp-4);
   padding: 0 var(--sp-6);
-  background: rgba(11, 11, 16, 0.85);
+  background: rgba(6, 13, 27, 0.88);
   border-top: 1px solid var(--line-1);
   backdrop-filter: blur(24px) saturate(1.4);
 }

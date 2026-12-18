@@ -1,56 +1,73 @@
-/* Design tokens: the runtime source of truth (DESIGN.md documents them,
-   Overlay/OverlayTheme.cs mirrors the colors; OverlayThemeTests checks it). */
+/* Design tokens reskinned to Hypervision (deep navy, Inter, light-gray CTAs,
+   blue accent). The overlay mirrors the shared colors in OverlayTheme.cs;
+   OverlayThemeTests keeps both sides in sync. */
 
-/* Geist when installed; otherwise the Segoe stack below takes over. */
-@font-face { font-family: "Geist"; src: local("Geist"), local("Geist Variable"), local("Geist-Regular"); font-weight: 100 900; }
-@font-face { font-family: "Geist Mono"; src: local("Geist Mono"), local("GeistMono-Regular"); font-weight: 100 900; }
+@font-face {
+  font-family: "Inter";
+  src: url("../fonts/Inter-Variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("../fonts/JetBrainsMono-Variable.woff2") format("woff2");
+  font-weight: 100 800;
+  font-style: normal;
+  font-display: swap;
+}
 
 :root {
   color-scheme: dark;
 
-  /* Surfaces, darkest to most raised */
-  --surface-0: #08080c;   /* app background */
-  --surface-1: #0b0b10;   /* header, commit bar */
-  --surface-2: #0d0d12;   /* cards */
-  --surface-3: #18181b;   /* raised / hover */
-  --surface-inset: #09090d; /* inputs, wells */
+  /* Hypervision navy surfaces, darkest to most raised */
+  --surface-0: #030713;   /* app background (Hypervision --bg) */
+  --surface-1: #060d1b;   /* header, commit bar (--bg-2) */
+  --surface-2: #101828;   /* cards (--surface) */
+  --surface-3: #1e2939;   /* raised / hover (--surface-2) */
+  --surface-inset: #080f1d; /* inputs, wells */
 
-  --line-1: rgba(255, 255, 255, 0.07);
-  --line-2: rgba(255, 255, 255, 0.1);
-  --line-strong: rgba(255, 255, 255, 0.16);
+  --line-1: rgba(255, 255, 255, 0.1);
+  --line-2: rgba(255, 255, 255, 0.14);
+  --line-strong: rgba(255, 255, 255, 0.2);
 
   --text-1: #fafafa;
-  --text-2: #a1a1aa;
-  --text-3: #71717a;
+  --text-2: #a1a1a1;
+  --text-3: #677383;
 
-  /* Brand accent: selection, focus, primary action (amber gold) */
-  --accent: #fbbf24;
-  --accent-hover: #fcd34d;
-  --accent-ink: #1a1405;  /* text on an accent fill */
-  --accent-soft: rgba(251, 191, 36, 0.12);
-  --accent-line: rgba(251, 191, 36, 0.35);
-  --accent-glow: rgba(251, 191, 36, 0.3);
+  /* Blue accent: selection, focus, live indicators and glows */
+  --accent: #3b82f6;
+  --accent-hover: #60a5fa;
+  --accent-ink: #ffffff;
+  --accent-soft: rgba(59, 130, 246, 0.14);
+  --accent-line: rgba(59, 130, 246, 0.42);
+  --accent-glow: rgba(59, 130, 246, 0.32);
+
+  /* Hypervision primary CTAs are light gray with dark ink */
+  --cta: #e5e5e5;
+  --cta-hover: #f7f7f7;
+  --cta-ink: #171717;
 
   /* Live readouts and HUD geometry */
-  --signal: #4adae6;
-  --signal-soft: rgba(74, 218, 230, 0.1);
-  --signal-dim: #5a949d;
+  --signal: #00a6f4;
+  --signal-soft: rgba(0, 166, 244, 0.12);
+  --signal-dim: #4f8fa8;
 
   /* States */
-  --ok: #22c55e;
-  --ok-soft: rgba(34, 197, 94, 0.1);
-  --warn: #fb923c;
-  --warn-soft: rgba(251, 146, 60, 0.1);
-  --danger: #ef4444;
-  --danger-soft: rgba(239, 68, 68, 0.12);
-  --danger-fill: #c0262d;  /* solid "Detected" badge */
-  --idle: #71717a;
+  --ok: #00c951;
+  --ok-soft: rgba(0, 201, 81, 0.12);
+  --warn: #f0b135;
+  --warn-soft: rgba(240, 177, 53, 0.12);
+  --danger: #fb2c36;
+  --danger-soft: rgba(251, 44, 54, 0.13);
+  --danger-fill: #c0262d;  /* solid failure badge */
+  --idle: #677383;
   --idle-soft: rgba(255, 255, 255, 0.04);
 
   /* Type */
-  --font-ui: "Geist", "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
-  --font-display: "Geist", "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif;
-  --font-mono: "Geist Mono", "Cascadia Mono", "Cascadia Code", Consolas, monospace;
+  --font-ui: "Inter", "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+  --font-display: "Inter", "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Mono", "Cascadia Code", Consolas, monospace;
   --fs-11: 11px;
   --fs-12: 12px;
   --fs-13: 13px;
@@ -71,16 +88,16 @@
   --sp-8: 32px;
   --sp-10: 40px;
 
-  /* Radii */
-  --r-xs: 4px;
-  --r-sm: 6px;
-  --r-md: 10px;
-  --r-lg: 12px;
+  /* Radii — Hypervision's softer cards and rounded controls */
+  --r-xs: 6px;
+  --r-sm: 8px;
+  --r-md: 12px;
+  --r-lg: 16px;
   --r-pill: 999px;
 
-  /* Elevation: borders do the work; shadows only for lift and overlays */
+  /* Elevation: borders do the work; navy-tinted lift for overlays */
   --elev-1: none;
-  --elev-2: 0 18px 48px rgba(0, 0, 0, 0.6);
+  --elev-2: 0 24px 60px rgba(0, 0, 0, 0.58);
   --elev-lift: 0 14px 32px rgba(0, 0, 0, 0.45);
 
   /* Motion */

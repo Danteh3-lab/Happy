@@ -8,18 +8,18 @@ namespace HappyBot.Overlay;
 internal static class OverlayTheme
 {
     // Mirrors of ui/styles/tokens.css
-    public static readonly Color Accent = ColorTranslator.FromHtml("#fbbf24");   // --accent
-    public static readonly Color Signal = ColorTranslator.FromHtml("#4adae6");   // --signal
-    public static readonly Color SignalDim = ColorTranslator.FromHtml("#5a949d"); // --signal-dim
-    public static readonly Color Ok = ColorTranslator.FromHtml("#22c55e");       // --ok
-    public static readonly Color Warn = ColorTranslator.FromHtml("#fb923c");     // --warn
-    public static readonly Color Danger = ColorTranslator.FromHtml("#ef4444");   // --danger
+    public static readonly Color Accent = ColorTranslator.FromHtml("#3b82f6");   // --accent
+    public static readonly Color Signal = ColorTranslator.FromHtml("#00a6f4");   // --signal
+    public static readonly Color SignalDim = ColorTranslator.FromHtml("#4f8fa8"); // --signal-dim
+    public static readonly Color Ok = ColorTranslator.FromHtml("#00c951");       // --ok
+    public static readonly Color Warn = ColorTranslator.FromHtml("#f0b135");     // --warn
+    public static readonly Color Danger = ColorTranslator.FromHtml("#fb2c36");   // --danger
     public static readonly Color Text = ColorTranslator.FromHtml("#fafafa");     // --text-1
-    public static readonly Color TextMuted = ColorTranslator.FromHtml("#a1a1aa"); // --text-2
-    public static readonly Color Panel = ColorTranslator.FromHtml("#0b0b10");    // --surface-1
+    public static readonly Color TextMuted = ColorTranslator.FromHtml("#a1a1a1"); // --text-2
+    public static readonly Color Panel = ColorTranslator.FromHtml("#060d1b");    // --surface-1
 
     // Overlay-only colors
-    public static readonly Color PanelLine = Color.FromArgb(42, 47, 58);
+    public static readonly Color PanelLine = Color.FromArgb(30, 41, 57);
     public static readonly Color Orange = Color.FromArgb(255, 155, 62);
     public static readonly Color Yellow = Color.FromArgb(255, 221, 78);
 

@@ -1,36 +1,36 @@
 ---
 version: beta
 name: "DANBOT Control Deck"
-description: "A dark gaming dashboard that makes live combat automation state explicit first and configuration second."
+description: "A Hypervision-styled navy gaming dashboard that makes live combat automation state explicit first and configuration second."
 colors:
-  surface-0: "#08080C"
-  surface-1: "#0B0B10"
-  surface-2: "#0D0D12"
-  surface-3: "#18181B"
-  surface-inset: "#09090D"
+  surface-0: "#030713"
+  surface-1: "#060D1B"
+  surface-2: "#101828"
+  surface-3: "#1E2939"
+  surface-inset: "#080F1D"
   text-1: "#FAFAFA"
-  text-2: "#A1A1AA"
-  text-3: "#71717A"
-  accent: "#FBBF24"
-  accent-hover: "#FCD34D"
-  signal: "#4ADAE6"
-  signal-dim: "#5A949D"
-  ok: "#22C55E"
-  warn: "#FB923C"
-  danger: "#EF4444"
+  text-2: "#A1A1A1"
+  text-3: "#677383"
+  accent: "#3B82F6"
+  accent-hover: "#60A5FA"
+  signal: "#00A6F4"
+  signal-dim: "#4F8FA8"
+  ok: "#00C951"
+  warn: "#F0B135"
+  danger: "#FB2C36"
 typography:
   ui:
-    fontFamily: "Geist, Segoe UI Variable Text, Segoe UI, system-ui, sans-serif"
+    fontFamily: "Inter, Segoe UI Variable Text, Segoe UI, system-ui, sans-serif"
   display:
-    fontFamily: "Geist, Segoe UI Variable Display, Segoe UI, system-ui, sans-serif"
+    fontFamily: "Inter, Segoe UI Variable Display, Segoe UI, system-ui, sans-serif"
   mono:
-    fontFamily: "Cascadia Mono, Cascadia Code, Consolas, monospace"
+    fontFamily: "JetBrains Mono, Cascadia Mono, Cascadia Code, Consolas, monospace"
   scale: [11, 12, 13, 15, 18, 24, 32, 44]
 rounded:
-  xs: "4px"
-  sm: "6px"
-  md: "10px"
-  lg: "12px"
+  xs: "6px"
+  sm: "8px"
+  md: "12px"
+  lg: "16px"
 spacing:
   grid: "4px"
   page-max: "1180px"
@@ -70,11 +70,11 @@ A combat HUD on a dark console: whether the bot is live is the primary instrumen
 
 ## Colors
 
-Five near-black surfaces separate app background, glass chrome (header, commit bar), cards, raised/hover states and inset wells; borders, not shadows, separate them. Amber gold (`--accent`) is reserved for selection, focus, the primary action (a gold fill with dark `--accent-ink` text), the active-page dot and the `.deck` brand suffix. Cyan (`--signal`) marks live readouts, counters and HUD geometry. State colors carry meaning: green `--ok` is live or committed, amber `--warn` is a recoverable pending state (unapplied timings, unsaved profile), red `--danger` is failure. Status badges are pills: tinted green for ok, solid red (`--danger-fill`) for failure. Every state color is paired with an icon shape and text.
+Five deep navy surfaces separate app background, glass chrome (header, commit bar), cards, raised/hover states and inset wells; borders, not shadows, separate them. Hypervision blue (`--accent`) is reserved for selection, focus, live indicators, the active-page dot and the `FOR HONOR` product pill. Primary actions use Hypervision's light-gray fill (`--cta` with dark `--cta-ink` text). Info blue (`--signal`) marks HUD geometry and live readouts. State colors carry meaning: green `--ok` is live or committed, amber `--warn` is a recoverable pending state (unapplied timings, unsaved profile), red `--danger` is failure. Status badges are pills: tinted green for ok, solid red (`--danger-fill`) for failure. Every state color is paired with an icon shape and text.
 
 ## Typography
 
-Geist (falling back to Segoe UI Variable when it is not installed) carries everything at a 14px base. Headings are bold with tight negative tracking; page titles are centered at 36px with a soft white glow, card titles 19px bold. Geist Mono / Cascadia Mono is reserved for keys, values, controller labels and compact machine state. Uppercase with tracking is limited to card eyebrows; stat labels and badges use sentence case.
+Inter (self-hosted, falling back to Segoe UI Variable) carries everything at a 14px base. Headings are bold with tight negative tracking; page titles are centered at 36px, card titles 19px bold. JetBrains Mono / Cascadia Mono is reserved for keys, values, controller labels and compact machine state. Uppercase with tracking is limited to the brand pill and card eyebrows; stat labels and badges use sentence case.
 
 ## Layout
 
@@ -87,7 +87,7 @@ Geist (falling back to Segoe UI Variable when it is not installed) carries every
 
 ## Elevation & Depth
 
-Hierarchy comes from tonal surfaces, hairline borders and one inset top highlight. Glow is reserved for live state (run orb, active nav icon, enabled tiles) and never carries meaning on its own. The page background has a faint 32px grid; the run card adds HUD corner brackets.
+Hierarchy comes from navy tonal surfaces, hairline borders and one inset top highlight. Blue glow is reserved for live state (run orb, active nav icon, enabled tiles) and never carries meaning on its own. The page background has a faint 32px grid; the run card adds HUD corner brackets.
 
 ## Shapes
 

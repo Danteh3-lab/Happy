@@ -25,9 +25,9 @@ h1 {
   font-family: var(--font-display);
   font-size: 36px;
   font-weight: 700;
-  letter-spacing: -0.035em;
+  letter-spacing: -0.03em;
   line-height: 1.1;
-  text-shadow: 0 4px 24px rgba(255, 255, 255, 0.2);
+  text-shadow: none;
 }
 h1:focus { outline: none; }
 
